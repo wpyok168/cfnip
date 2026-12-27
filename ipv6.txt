@@ -1,22 +1,22 @@
 # Cloudflare IP
-# 生成时间 2026-12-27 10:48:15
+# 生成时间 2026-12-27 18:03:17
 # IPv6
 # 总数 25 US:10 NonUS:15
 
 [2606:4700:4402::]:8443#未知-IPV6
-[2606:4700:4404::]:8443#未知-IPV6
-[2606:4700:440b::]:8443#未知-IPV6
-[2606:4700:83b1::]:8443#United States-IPV6
-[2606:4700:83b2::]:8443#United States-IPV6
-[2606:4700:83b3::]:8443#United States-IPV6
-[2606:4700:83b9::]:8443#United States-IPV6
-[2606:4700:83ba::]:8443#United States-IPV6
-[2606:4700:8dea::]:8443#United States-IPV6
-[2606:4700:9ae3::]:8443#United States-IPV6
-[2606:4700:9b02::]:8443#United States-IPV6
-[2606:4700:9b08::]:8443#United States-IPV6
-[2606:4700:9c66::]:8443#United States-IPV6
-[2a06:98c1:3101::]:8443#未知-IPV6
+[2606:4700:4407::]:8443#未知-IPV6
+[2606:4700:440c::]:8443#未知-IPV6
+[2606:4700:440f::]:8443#未知-IPV6
+[2606:4700:839d::]:8443#United States-IPV6
+[2606:4700:83b7::]:8443#United States-IPV6
+[2606:4700:8caf::]:8443#United States-IPV6
+[2606:4700:90c1::]:8443#United States-IPV6
+[2606:4700:91b4::]:8443#United States-IPV6
+[2606:4700:91be::]:8443#United States-IPV6
+[2606:4700:976f::]:8443#United States-IPV6
+[2606:4700:99ee::]:8443#United States-IPV6
+[2606:4700:9a67::]:8443#United States-IPV6
+[2606:4700:9ad9::]:8443#United States-IPV6
 [2a06:98c1:3107::]:8443#未知-IPV6
 [2a06:98c1:3120:c39b:f77:4fc1:b18b:c12]:8443#未知-IPV6
 [2a06:98c1:3120:c39b:7522:c680:d288:d13c]:8443#未知-IPV6
